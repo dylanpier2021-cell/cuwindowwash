@@ -18,7 +18,7 @@ export const metadata: Metadata = buildMetadata({
   description:
     'Residential window cleaning in Champaign-Urbana: interior and exterior glass, screens, tracks, sills, and hard water stain removal. Brighter rooms, streak-free results.',
   path: service.path,
-  image: '/images/service-residential.svg',
+  image: '/images/service-residential.jpg',
 });
 
 const includes = [
@@ -114,12 +114,12 @@ export default function ResidentialPage() {
 
           <aside className="space-y-6">
             <div className="overflow-hidden rounded-4xl bg-white p-3 shadow-soft">
-              {/* SWAP POINT: real photo of a clean home window. */}
+              {/* Licensed stock photo (Pexels). SWAP POINT: real photo of a clean home window. */}
               <Image
-                src="/images/service-residential.svg"
-                alt="A bright, freshly cleaned residential window with the yard visible outside"
-                width={800}
-                height={600}
+                src="/images/service-residential.jpg"
+                alt="A charming home with large, clean, multi-pane windows"
+                width={1200}
+                height={900}
                 className="h-auto w-full rounded-3xl object-cover"
               />
             </div>

@@ -68,18 +68,18 @@ export default function HomePage() {
 
           <div className="relative">
             <div className="overflow-hidden rounded-4xl bg-white p-3 shadow-soft">
-              {/* SWAP POINT: replace with a real photo of Noah's work. */}
+              {/* Licensed stock photo (Pexels). SWAP POINT: replace with a real photo of Noah's work. */}
               <Image
-                src="/images/hero-window-cleaning.svg"
-                alt="Bright, freshly cleaned home windows letting in clear sunlight"
-                width={1200}
-                height={900}
+                src="/images/hero-window-cleaning.jpg"
+                alt="A professional cleaning a window to a clear, streak-free shine"
+                width={1600}
+                height={1080}
                 priority
                 className="h-auto w-full rounded-3xl object-cover"
               />
             </div>
             <div className="absolute -bottom-4 left-6 hidden rounded-2xl bg-grass-500 px-4 py-3 text-sm font-bold text-white shadow-soft sm:block">
-              Streak-free, every time
+              Bright, streak-free glass
             </div>
           </div>
         </div>
@@ -155,7 +155,7 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* Free quote form (compliant LeadForm) */}
+      {/* Free-quote CTA band. The single lead form lives only on /contact. */}
       <QuoteCTA />
     </>
   );

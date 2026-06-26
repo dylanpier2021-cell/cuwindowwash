@@ -39,14 +39,14 @@ export const siteConfig = {
   /** Same number, digits only, for tel: links. */
   phoneHref: '+12173933601',
   /** Branded contact email. Used everywhere an email appears. */
-  email: 'cuwindowwash@gmail.com',
+  email: 'noahzgreen1@gmail.com',
 
   // --- Web ------------------------------------------------------------------
   /** Canonical production domain (no trailing slash). */
   url: 'https://cuwindowwash.com',
   domainLabel: 'cuwindowwash.com',
   /** Default Open Graph / Twitter share image (stored locally, swap for a real photo). */
-  ogImage: '/images/og-cu-window-washing.svg',
+  ogImage: '/images/og-cu-window-washing.jpg',
 
   // --- Service area ---------------------------------------------------------
   /** Short line used in the footer and contact page. No street address (home-based sole proprietor). */

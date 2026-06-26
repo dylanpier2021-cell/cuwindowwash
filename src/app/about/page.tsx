@@ -49,12 +49,14 @@ export default function AboutPage() {
         <div className="container-page grid gap-12 lg:grid-cols-[1fr_1.4fr]">
           <div>
             <div className="overflow-hidden rounded-4xl bg-white p-3 shadow-soft">
-              {/* SWAP POINT: replace with a real professional photo of Noah Green. */}
+              {/* Licensed stock photo (Pexels) of clean, sunlit windows. We do NOT
+                  use a stock person here, since presenting a stranger as Noah would
+                  be misleading. SWAP POINT: replace with a real professional photo of Noah Green. */}
               <Image
-                src="/images/noah-green.svg"
-                alt="Noah Green, owner and operator of the window cleaning business"
-                width={600}
-                height={600}
+                src="/images/about-windows.jpg"
+                alt="Sunlight pouring through clean, clear windows into a bright room"
+                width={1000}
+                height={1000}
                 className="h-auto w-full rounded-3xl object-cover"
               />
             </div>

@@ -30,8 +30,8 @@ export const posts: PostMeta[] = [
     date: '2026-05-12',
     displayDate: 'May 12, 2026',
     readingTime: '4 min read',
-    image: '/images/blog-how-often.svg',
-    imageAlt: 'A bright living room window letting in clean, clear sunlight after a professional cleaning.',
+    image: '/images/blog-how-often.jpg',
+    imageAlt: 'A bright, light-filled living room with clean windows in an apartment.',
   },
   {
     slug: 'why-clean-windows-matter',
@@ -44,8 +44,8 @@ export const posts: PostMeta[] = [
     date: '2026-05-26',
     displayDate: 'May 26, 2026',
     readingTime: '4 min read',
-    image: '/images/blog-why-matter.svg',
-    imageAlt: 'A clean storefront window reflecting a bright central-Illinois sky.',
+    image: '/images/blog-why-matter.jpg',
+    imageAlt: 'A clean retail storefront with bright, clear glass windows.',
   },
   {
     slug: 'what-to-expect-from-a-professional-visit',
@@ -58,8 +58,8 @@ export const posts: PostMeta[] = [
     date: '2026-06-09',
     displayDate: 'June 9, 2026',
     readingTime: '5 min read',
-    image: '/images/blog-what-to-expect.svg',
-    imageAlt: 'A professional window cleaner wiping a home window to a streak-free shine.',
+    image: '/images/blog-what-to-expect.jpg',
+    imageAlt: 'A window cleaner using a squeegee to clean a glass storefront window.',
   },
 ];
 

@@ -2,7 +2,7 @@ You are a senior full-stack engineer and SEO-focused web designer. Build a compl
 
 **Who this is for:** The client is Noah Green, owner and operator of a professional window cleaning business serving Champaign, Urbana, and the surrounding Champaign County area in central Illinois. He cleans windows for both homes and businesses. He is honest, dependable, detail-oriented, and locally focused. The site should feel clean, bright, trustworthy, and local. The goal is to get homeowners and business owners to request a free quote.
 
-**Brand:** Use "Noah Green" (his full legal name) as the business name everywhere: site title, logo text, footer, copyright, contact, and all legal and consent text. He operates as a sole proprietor with no DBA, so do not invent a company name. Domain is cuwindowwash.com and the contact email is cuwindowwashing@gmail.com. Put the business name in a single config field so it can be swapped everywhere at once later if he ever registers a DBA. Voice: friendly, plain-spoken, professional, reliable, locally rooted.
+**Brand:** Use "Noah Green" (his full legal name) as the business name everywhere: site title, logo text, footer, copyright, contact, and all legal and consent text. He operates as a sole proprietor with no DBA, so do not invent a company name. Domain is cuwindowwash.com and the contact email is noahzgreen1@gmail.com. Put the business name in a single config field so it can be swapped everywhere at once later if he ever registers a DBA. Voice: friendly, plain-spoken, professional, reliable, locally rooted.
 
 **Tech stack (required):** Next.js (App Router) + TypeScript + Tailwind CSS. Static-generate everything possible. Centralize all business info in one `siteConfig.ts`: legal business name, phone, branded email, service area, social links, Terms URL, Privacy URL. Every page, form, and legal doc must read from this file so nothing drifts out of sync, because carriers reject inconsistencies.
 
@@ -12,7 +12,7 @@ You are a senior full-stack engineer and SEO-focused web designer. Build a compl
 
 1. Multi-page professional site. One-pagers are auto-rejected. Required pages: Home, About, Services parent plus child pages, Location pages, Blog (active with real posts), Contact, Thank-You, Privacy Policy, Terms & Conditions.
 2. Clear business info: About page with Noah's story and company details, Contact page with service area, phone, and email, all pulled from config. Phone, service area, and email also in the footer on every page.
-3. Use the contact email cuwindowwashing@gmail.com everywhere an email appears, pulled from the single field in `siteConfig.ts`.
+3. Use the contact email noahzgreen1@gmail.com everywhere an email appears, pulled from the single field in `siteConfig.ts`.
 4. The Contact / opt-in form, build exactly like this. Fields in order: First Name, Last Name, Phone (required), Email (required). Below the fields, TWO separate, optional, unchecked consent checkboxes with this verbatim text:
    - Checkbox 1 (transactional): "By checking this box, I consent to receive transactional messages related to my account or the services I have requested from Noah Green. These messages may include appointment confirmations, scheduling reminders, and service notifications among others. Message frequency may vary. Message & Data rates may apply. Reply HELP for help or STOP to opt out."
    - Checkbox 2 (marketing): "By checking this box, I consent to receive marketing and promotional messages, including special offers, discounts, and seasonal service reminders, among others, from Noah Green. Message frequency may vary. Message & Data rates may apply. Reply HELP for help or STOP to opt out."
@@ -46,6 +46,6 @@ You are a senior full-stack engineer and SEO-focused web designer. Build a compl
 
 **Phone:** Use +1 217-393-3601 as the public phone number everywhere a phone appears: header, footer, Contact page, all forms, and the HELP line in the SMS sections of the legal pages. Wire it through the single field in `siteConfig.ts` so it stays consistent sitewide.
 
-**Compliance inputs needed, ask me these in your clarifying paragraph:** Business is a sole proprietorship under legal name "Noah Green" with no DBA. Domain is cuwindowwash.com with contact email cuwindowwashing@gmail.com and phone +1 217-393-3601. Still needed: confirm the service area cities are correct (Champaign, Urbana, Savoy, Mahomet, St. Joseph, Monticello).
+**Compliance inputs needed, ask me these in your clarifying paragraph:** Business is a sole proprietorship under legal name "Noah Green" with no DBA. Domain is cuwindowwash.com with contact email noahzgreen1@gmail.com and phone +1 217-393-3601. Still needed: confirm the service area cities are correct (Champaign, Urbana, Savoy, Mahomet, St. Joseph, Monticello).
 
 Start by sending me your clarifying questions in one short paragraph, then build.

@@ -18,7 +18,7 @@ export const metadata: Metadata = buildMetadata({
   description:
     'Commercial window cleaning in Champaign-Urbana for storefronts, offices, and small business properties. Recurring maintenance plans and flexible, low-disruption scheduling.',
   path: service.path,
-  image: '/images/service-commercial.svg',
+  image: '/images/service-commercial.jpg',
 });
 
 const properties = [
@@ -115,12 +115,12 @@ export default function CommercialPage() {
 
           <aside className="space-y-6">
             <div className="overflow-hidden rounded-4xl bg-white p-3 shadow-soft">
-              {/* SWAP POINT: real photo of a clean storefront or office. */}
+              {/* Licensed stock photo (Pexels). SWAP POINT: real photo of a clean storefront or office. */}
               <Image
-                src="/images/service-commercial.svg"
-                alt="A clean storefront with bright, streak-free display windows"
-                width={800}
-                height={600}
+                src="/images/service-commercial.jpg"
+                alt="A clean coffee-shop storefront with a large, spotless display window"
+                width={1200}
+                height={900}
                 className="h-auto w-full rounded-3xl object-cover"
               />
             </div>

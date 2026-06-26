@@ -64,16 +64,16 @@ Each route is a folder with a `page.tsx`. Location pages are generated from `lib
 
 ### 4. Images (`public/images/`)
 
-All images are **clearly-labeled SVG placeholders**. Each has a `SWAP POINT` comment in the file and in the code that references it.
+All images are **real licensed stock photos from [Pexels](https://www.pexels.com/license/)** (free for commercial use, no attribution required). They are stored locally in `public/images/` as `.jpg`. Each `<Image>` in the code has a comment noting it is a licensed stock photo and a `SWAP POINT` where Noah's own photos can replace them.
 
-**To use real photos:** drop a real `.jpg`/`.png`/`.webp` into `public/images/`, then update the `src="..."` in the relevant component or page (search the code for `SWAP POINT`). Recommended sources for licensed stock until Noah's own photos are ready: Unsplash and Pexels (clean residential/commercial windows, professional window cleaners at work, bright central-Illinois homes and storefronts). If you host images on a remote CDN, add the hostname to `images.remotePatterns` in `next.config.mjs`.
+**To use Noah's real photos:** drop a real `.jpg`/`.png`/`.webp` into `public/images/` (keep the same file name to avoid editing code, or update the `src="..."` in the relevant page). If you host images on a remote CDN instead, add the hostname to `images.remotePatterns` in `next.config.mjs`.
 
-Files to swap:
-- `hero-window-cleaning.svg` — homepage hero
-- `service-residential.svg`, `service-commercial.svg` — service pages
-- `noah-green.svg` — About page owner photo (use a real professional photo of Noah)
-- `blog-*.svg` — blog post images
-- `og-cu-window-washing.svg` — social share image (regenerate if the business name changes)
+Files (currently real stock photos, swap for Noah's own when available):
+- `hero-window-cleaning.jpg` — homepage hero (a pro cleaning a home window)
+- `service-residential.jpg`, `service-commercial.jpg` — service pages
+- `about-windows.jpg` — About page image (clean sunlit windows; we intentionally do NOT use a stock person as "Noah". Replace with a real photo of Noah when available.)
+- `blog-*.jpg` — blog post images
+- `og-cu-window-washing.jpg` — social share image (1200x630; regenerate if the business name changes)
 
 ---
 
@@ -122,7 +122,7 @@ Use these exactly when filling out the GHL / Twilio campaign registration. Keep 
 **Business type:** Sole proprietorship
 **Legal business name:** Noah Green
 **Website:** https://cuwindowwash.com
-**Email:** cuwindowwash@gmail.com
+**Email:** noahzgreen1@gmail.com
 **Phone:** +1 217-393-3601
 
 **Campaign use-case description:**
@@ -153,7 +153,8 @@ These are items to confirm or fill in before or shortly after launch:
 
 - [ ] **Insurance:** The site intentionally does **not** claim "fully insured" anywhere yet (an unverified claim can read as deceptive and risk the A2P review). Once Noah confirms active insurance, add an "Insured" line to the trust band (`src/components/TrustBand.tsx`) and the About page (`src/app/about/page.tsx`). Search for the `insur` TODO comments.
 - [ ] **Response time:** No hard response-time guarantee is advertised. Once Noah decides what he can commit to, add a specific line (for example, "Most quotes answered same day") in `src/components/HowItWorks.tsx` and `src/app/contact/page.tsx`. Search for the response-time TODO comments.
-- [ ] **Real photos:** Replace all SVG placeholders in `public/images/` (especially the owner photo `noah-green.svg`) with real licensed or owned photos. Search the code for `SWAP POINT`.
+- [ ] **Pricing figures:** The Pricing section (`src/components/Pricing.tsx`) explains the transparent, custom-quote pricing structure but shows no dollar amounts yet. Once Noah sets starting prices, add them where the `TODO` comment is. Do not show invented numbers.
+- [ ] **Photos:** The site uses real licensed Pexels stock photos. When Noah has his own photos (especially a real photo of him for the About page, currently `about-windows.jpg`), drop them into `public/images/` keeping the same file names. Search the code for `SWAP POINT`.
 - [ ] **Testimonials:** `src/components/Testimonials.tsx` shows clearly-marked **sample** reviews. Replace them with real, verifiable customer reviews and remove the "Sample review" labels.
 - [ ] **GHL form check:** Confirm the embedded GoHighLevel form uses the exact two consent checkboxes (verbatim text above), both optional, with separate Privacy and Terms links, and that it redirects to `/thank-you` on submit (no multi-step opt-in chain).
 - [ ] **Service area:** Confirmed as Champaign, Urbana, Savoy, Mahomet, St. Joseph, Monticello. Add Tolono, Rantoul, or others later by adding to `lib/locations.ts` and `lib/locationsContent.ts`.

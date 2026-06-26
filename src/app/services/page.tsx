@@ -7,6 +7,7 @@ import { ServiceCard } from '@/components/Cards';
 import PageHero from '@/components/PageHero';
 import Breadcrumbs from '@/components/Breadcrumbs';
 import HowItWorks from '@/components/HowItWorks';
+import Pricing from '@/components/Pricing';
 import QuoteCTA from '@/components/QuoteCTA';
 import { CheckIcon } from '@/components/icons';
 
@@ -71,6 +72,8 @@ export default function ServicesPage() {
           </ul>
         </div>
       </section>
+
+      <Pricing />
 
       <HowItWorks />
 
