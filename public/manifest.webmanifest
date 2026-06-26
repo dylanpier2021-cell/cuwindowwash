@@ -1,0 +1,12 @@
+{
+  "name": "Noah Green Window Cleaning",
+  "short_name": "Noah Green",
+  "description": "Friendly, dependable window cleaning for homes and businesses across Champaign, Urbana, and the surrounding area.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#06a8f4",
+  "icons": [
+    { "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}

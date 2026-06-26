@@ -1,0 +1,16 @@
+<!-- PLACEHOLDER blog image. SWAP POINT: real photo. -->
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" role="img" aria-label="A calendar beside a bright clean window">
+  <rect width="640" height="360" fill="#eff9ff"/>
+  <rect x="60" y="50" width="300" height="260" rx="12" fill="#ffffff" stroke="#0086d1" stroke-opacity="0.25" stroke-width="5"/>
+  <rect x="80" y="70" width="260" height="220" fill="#bfeeff"/>
+  <rect x="206" y="70" width="10" height="220" fill="#ffffff"/>
+  <rect x="80" y="174" width="260" height="10" fill="#ffffff"/>
+  <rect x="400" y="90" width="180" height="180" rx="12" fill="#2db847"/>
+  <rect x="400" y="90" width="180" height="44" rx="12" fill="#1b772f"/>
+  <g fill="#ffffff" font-family="system-ui, sans-serif" font-weight="800">
+    <text x="490" y="122" text-anchor="middle" font-size="22">PLAN</text>
+    <text x="490" y="210" text-anchor="middle" font-size="64">1-2x</text>
+    <text x="490" y="248" text-anchor="middle" font-size="20">a year</text>
+  </g>
+  <path d="M150 150 l9 22 22 9 -22 9 -9 22 -9 -22 -22 -9 22 -9z" fill="#ffffff"/>
+</svg>

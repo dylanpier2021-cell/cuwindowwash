@@ -1,0 +1,16 @@
+<!-- PLACEHOLDER blog image. SWAP POINT: real photo. -->
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" role="img" aria-label="A bright storefront reflecting a clear blue sky">
+  <defs>
+    <linearGradient id="bw" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#76d5ff"/><stop offset="1" stop-color="#def2ff"/></linearGradient>
+  </defs>
+  <rect width="640" height="360" fill="url(#bw)"/>
+  <rect x="0" y="270" width="640" height="90" fill="#54d268" opacity="0.85"/>
+  <rect x="90" y="90" width="200" height="200" fill="#ffffff" stroke="#0086d1" stroke-opacity="0.3" stroke-width="5"/>
+  <rect x="110" y="110" width="160" height="160" fill="#bfeeff"/>
+  <rect x="350" y="60" width="200" height="230" fill="#ffffff" stroke="#0086d1" stroke-opacity="0.3" stroke-width="5"/>
+  <rect x="370" y="80" width="160" height="190" fill="#bfeeff"/>
+  <polygon points="120,118 180,118 140,262 110,262" fill="#ffffff" opacity="0.45"/>
+  <polygon points="384,90 440,90 400,260 360,260" fill="#ffffff" opacity="0.45"/>
+  <circle cx="540" cy="90" r="44" fill="#fff3b0"/>
+  <path d="M300 160 l9 22 22 9 -22 9 -9 22 -9 -22 -22 -9 22 -9z" fill="#ffffff"/>
+</svg>

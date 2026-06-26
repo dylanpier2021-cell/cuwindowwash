@@ -1,0 +1,45 @@
+<!--
+  PLACEHOLDER ILLUSTRATION. SWAP POINT.
+  Replace with a real royalty-free or licensed photo of clean residential windows
+  or Noah cleaning a window (Unsplash/Pexels), or Noah's own photo.
+  Keep the file name the same, or update the reference in src/app/page.tsx.
+-->
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-label="Bright, freshly cleaned home windows on a sunny day">
+  <defs>
+    <linearGradient id="hSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#76d5ff"/>
+      <stop offset="0.7" stop-color="#def2ff"/>
+      <stop offset="1" stop-color="#ffffff"/>
+    </linearGradient>
+    <linearGradient id="hGlass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#eafaff"/>
+      <stop offset="0.5" stop-color="#bfeeff"/>
+      <stop offset="1" stop-color="#ffffff"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#hSky)"/>
+  <circle cx="980" cy="170" r="90" fill="#fff3b0" opacity="0.85"/>
+  <rect x="0" y="800" width="1200" height="100" fill="#54d268" opacity="0.85"/>
+  <rect x="0" y="790" width="1200" height="22" fill="#2db847" opacity="0.6"/>
+
+  <!-- Window -->
+  <g transform="translate(330 210)">
+    <rect x="-26" y="-26" width="592" height="612" rx="26" fill="#ffffff"/>
+    <rect x="-26" y="-26" width="592" height="612" rx="26" fill="none" stroke="#0086d1" stroke-width="6" opacity="0.25"/>
+    <rect x="0" y="0" width="540" height="560" rx="10" fill="url(#hGlass)"/>
+    <rect x="262" y="0" width="16" height="560" fill="#ffffff"/>
+    <rect x="0" y="272" width="540" height="16" fill="#ffffff"/>
+    <!-- squeegee shine streak -->
+    <polygon points="40,40 220,40 120,520 40,520" fill="#ffffff" opacity="0.45"/>
+    <polygon points="300,40 360,40 240,520 180,520" fill="#ffffff" opacity="0.3"/>
+  </g>
+
+  <!-- Sparkles -->
+  <g fill="#ffffff">
+    <path d="M250 330 l10 26 26 10 -26 10 -10 26 -10 -26 -26 -10 26 -10z"/>
+    <path d="M940 470 l8 20 20 8 -20 8 -8 20 -8 -20 -20 -8 20 -8z" opacity="0.9"/>
+    <path d="M180 560 l6 16 16 6 -16 6 -6 16 -6 -16 -16 -6 16 -6z" opacity="0.8"/>
+  </g>
+
+  <text x="60" y="860" font-family="system-ui, sans-serif" font-size="26" fill="#0b4b73" opacity="0.55">Placeholder image. Swap for a real photo.</text>
+</svg>
