@@ -137,6 +137,22 @@ export default function PrivacyPage() {
             practices.
           </p>
 
+          <h2>Cookies and Tracking</h2>
+          <p>
+            Our website uses cookies and similar technologies to help the site function and to understand how visitors
+            use it so we can improve it. These may include essential cookies that keep the site working and basic
+            analytics that show general, non-identifying usage patterns such as which pages are visited.
+          </p>
+          <p>
+            Some features we use may set their own cookies. For example, our contact form is provided through a
+            third-party platform that may use cookies to operate the form and help prevent spam. We do not use cookies to
+            sell your personal information.
+          </p>
+          <p>
+            You can control or disable cookies through your browser settings. Turning off some cookies may affect how
+            parts of the site work. By continuing to use our site, you agree to our use of cookies as described here.
+          </p>
+
           <h2>Your choices</h2>
           <ul>
             <li>You can decline to provide information, though it may limit our ability to give you a quote or service.</li>
