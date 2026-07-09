@@ -45,7 +45,7 @@ export const posts: PostMeta[] = [
     displayDate: 'May 26, 2026',
     readingTime: '4 min read',
     image: '/images/blog-why-matter.jpg',
-    imageAlt: 'A clean retail storefront with bright, clear glass windows.',
+    imageAlt: 'A clean modern storefront with large, bright display windows.',
   },
   {
     slug: 'what-to-expect-from-a-professional-visit',
@@ -59,7 +59,7 @@ export const posts: PostMeta[] = [
     displayDate: 'June 9, 2026',
     readingTime: '5 min read',
     image: '/images/blog-what-to-expect.jpg',
-    imageAlt: 'A window cleaner using a squeegee to clean a glass storefront window.',
+    imageAlt: 'Sudsy cleaning solution sheeting down a pane of glass during a wash.',
   },
 ];
 

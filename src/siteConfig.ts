@@ -45,6 +45,8 @@ export const siteConfig = {
   /** Canonical production domain (no trailing slash). */
   url: 'https://cuwindowwash.com',
   domainLabel: 'cuwindowwash.com',
+  /** Google Business Profile "leave a review" deep link. Used by the /review star funnel. */
+  googleReviewUrl: 'https://g.page/r/CSJmZCIpnXBHEAE/review',
   /** Default Open Graph / Twitter share image (stored locally, swap for a real photo). */
   ogImage: '/images/og-cu-window-washing.jpg',
 

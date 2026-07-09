@@ -58,7 +58,7 @@ export default function ResidentialPage() {
       <PageHero
         eyebrow="For your home"
         title="Residential Window Cleaning"
-        subtitle="Brighter rooms, clearer views, and a home that feels freshly cared for. Inside and out."
+        subtitle="Brighter rooms, clearer views, and a home that just feels freshly cared for — inside and out."
       />
 
       <section className="py-16">
@@ -113,14 +113,14 @@ export default function ResidentialPage() {
           </div>
 
           <aside className="space-y-6">
-            <div className="overflow-hidden rounded-4xl bg-white p-3 shadow-soft">
-              {/* Licensed stock photo (Pexels). SWAP POINT: real photo of a clean home window. */}
+            <div className="overflow-hidden rounded-5xl bg-white p-3 shadow-soft-lg">
+              {/* Licensed stock photo (Pexels), windows only. SWAP POINT: real photo of a clean home window. */}
               <Image
                 src="/images/service-residential.jpg"
                 alt="A charming home with large, clean, multi-pane windows"
                 width={1200}
                 height={900}
-                className="h-auto w-full rounded-3xl object-cover"
+                className="h-auto w-full rounded-4xl object-cover"
               />
             </div>
             <div className="rounded-3xl border border-grass-100 bg-grass-50/50 p-6">

@@ -57,7 +57,7 @@ export default function CommercialPage() {
       <PageHero
         eyebrow="For your business"
         title="Commercial Window Cleaning"
-        subtitle="Clean, welcoming windows that make a great first impression, on a schedule that fits how you work."
+        subtitle="Bright, welcoming glass that makes a great first impression — on a schedule that fits how you actually work."
       />
 
       <section className="py-16">
@@ -114,14 +114,14 @@ export default function CommercialPage() {
           </div>
 
           <aside className="space-y-6">
-            <div className="overflow-hidden rounded-4xl bg-white p-3 shadow-soft">
-              {/* Licensed stock photo (Pexels). SWAP POINT: real photo of a clean storefront or office. */}
+            <div className="overflow-hidden rounded-5xl bg-white p-3 shadow-soft-lg">
+              {/* Licensed stock photo (Pexels), windows only. SWAP POINT: real photo of a clean storefront or office. */}
               <Image
                 src="/images/service-commercial.jpg"
-                alt="A clean coffee-shop storefront with a large, spotless display window"
+                alt="A sunlit storefront with large, spotless glass windows under a bright blue sky"
                 width={1200}
                 height={900}
-                className="h-auto w-full rounded-3xl object-cover"
+                className="h-auto w-full rounded-4xl object-cover"
               />
             </div>
             <div className="rounded-3xl border border-grass-100 bg-grass-50/50 p-6">

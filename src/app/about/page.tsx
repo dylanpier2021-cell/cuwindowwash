@@ -48,16 +48,16 @@ export default function AboutPage() {
       <section className="py-16">
         <div className="container-page grid gap-12 lg:grid-cols-[1fr_1.4fr]">
           <div>
-            <div className="overflow-hidden rounded-4xl bg-white p-3 shadow-soft">
-              {/* Licensed stock photo (Pexels) of clean, sunlit windows. We do NOT
+            <div className="overflow-hidden rounded-5xl bg-white p-3 shadow-soft-lg">
+              {/* Licensed stock photo (Pexels) of a clean window, windows only. We do NOT
                   use a stock person here, since presenting a stranger as Noah would
                   be misleading. SWAP POINT: replace with a real professional photo of Noah Green. */}
               <Image
                 src="/images/about-windows.jpg"
-                alt="Sunlight pouring through clean, clear windows into a bright room"
+                alt="A spotless, freshly cleaned window pane with a bright, clear view beyond"
                 width={1000}
                 height={1000}
-                className="h-auto w-full rounded-3xl object-cover"
+                className="h-auto w-full rounded-4xl object-cover"
               />
             </div>
             <div className="mt-6 rounded-3xl border border-sky-100 bg-sky-50/60 p-6">

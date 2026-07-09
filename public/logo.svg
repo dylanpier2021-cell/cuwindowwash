@@ -1,0 +1,10 @@
+<svg width="600" height="170" viewBox="0 0 600 170" role="img" xmlns="http://www.w3.org/2000/svg" aria-label="CU Window Washing logo">
+  <rect x="6" y="10" width="150" height="150" rx="34" fill="#06a8f4"/>
+  <rect x="34" y="38" width="94" height="94" rx="12" fill="none" stroke="#ffffff" stroke-width="7"/>
+  <line x1="81" y1="42" x2="81" y2="128" stroke="#ffffff" stroke-width="7" stroke-linecap="round"/>
+  <line x1="38" y1="85" x2="124" y2="85" stroke="#ffffff" stroke-width="7" stroke-linecap="round"/>
+  <path d="M116 114 l8 19 19 8 -19 8 -8 19 -8 -19 -19 -8 19 -8z" fill="#2db847" stroke="#ffffff" stroke-width="3" stroke-linejoin="round"/>
+  <text x="180" y="82" font-family="ui-rounded, Quicksand, system-ui, -apple-system, sans-serif" font-size="56" font-weight="800" fill="#0b4b73" letter-spacing="-1">CU Window</text>
+  <text x="180" y="134" font-family="ui-rounded, Quicksand, system-ui, -apple-system, sans-serif" font-size="56" font-weight="800" fill="#06a8f4" letter-spacing="-1">Washing</text>
+  <text x="183" y="160" font-family="ui-rounded, Quicksand, system-ui, -apple-system, sans-serif" font-size="15" font-weight="700" fill="#1e9737" letter-spacing="5">CHAMPAIGN · URBANA</text>
+</svg>

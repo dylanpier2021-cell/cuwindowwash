@@ -3,7 +3,7 @@ import Image from 'next/image';
 import type { ServiceSummary } from '@/lib/services';
 import type { LocationSummary } from '@/lib/locations';
 import type { PostMeta } from '@/lib/posts';
-import { CheckIcon, HomeIcon, StoreIcon, MapPinIcon } from './icons';
+import { CheckIcon, HomeIcon, StoreIcon, MapPinIcon, SparkleIcon } from './icons';
 
 const serviceIcons: Record<string, typeof HomeIcon> = {
   'residential-window-cleaning': HomeIcon,
@@ -13,7 +13,11 @@ const serviceIcons: Record<string, typeof HomeIcon> = {
 export function ServiceCard({ service }: { service: ServiceSummary }) {
   const Icon = serviceIcons[service.slug] ?? HomeIcon;
   return (
-    <article className="group flex flex-col rounded-4xl border border-sky-100 bg-white p-7 shadow-card transition hover:-translate-y-1 hover:shadow-soft">
+    <article className="group relative flex flex-col overflow-hidden rounded-5xl border border-sky-100 bg-white p-8 shadow-card transition hover:-translate-y-1 hover:shadow-soft">
+      <SparkleIcon
+        aria-hidden="true"
+        className="absolute right-5 top-5 h-6 w-6 text-sky-200 transition group-hover:animate-sparkle group-hover:text-sky-300"
+      />
       <span className="grid h-14 w-14 place-items-center rounded-2xl bg-gradient-to-br from-sky-400 to-sky-600 text-white shadow-soft">
         <Icon className="h-7 w-7" />
       </span>
@@ -42,9 +46,9 @@ export function LocationCard({ location }: { location: LocationSummary }) {
   return (
     <Link
       href={location.path}
-      className="group flex items-start gap-4 rounded-3xl border border-sky-100 bg-white p-6 shadow-card transition hover:-translate-y-1 hover:shadow-soft"
+      className="group flex items-start gap-4 rounded-4xl border border-sky-100 bg-white p-6 shadow-card transition hover:-translate-y-1 hover:shadow-soft"
     >
-      <span className="grid h-11 w-11 shrink-0 place-items-center rounded-2xl bg-grass-100 text-grass-600">
+      <span className="grid h-12 w-12 shrink-0 place-items-center rounded-2xl bg-grass-100 text-grass-600 transition group-hover:bg-grass-500 group-hover:text-white">
         <MapPinIcon className="h-5 w-5" />
       </span>
       <span>
@@ -57,9 +61,9 @@ export function LocationCard({ location }: { location: LocationSummary }) {
 
 export function BlogCard({ post }: { post: PostMeta }) {
   return (
-    <article className="group flex flex-col overflow-hidden rounded-4xl border border-sky-100 bg-white shadow-card transition hover:-translate-y-1 hover:shadow-soft">
+    <article className="group flex flex-col overflow-hidden rounded-5xl border border-sky-100 bg-white shadow-card transition hover:-translate-y-1 hover:shadow-soft">
       <Link href={post.path} className="block overflow-hidden">
-        {/* SWAP POINT: replace post images in /public/images with real photos. */}
+        {/* SWAP POINT: replace post images in /public/images with window-only photos. */}
         <Image
           src={post.image}
           alt={post.imageAlt}

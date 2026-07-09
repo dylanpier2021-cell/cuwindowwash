@@ -15,7 +15,7 @@ export const services: ServiceSummary[] = [
     name: 'Residential Window Cleaning',
     shortName: 'Residential',
     blurb:
-      'Bright, streak-free windows for your home, inside and out, with screens, tracks, and sills cleaned too.',
+      'Your whole house, brighter. I clean the glass, screens, tracks, and sills — inside and out — so every room feels a little sunnier.',
     bullets: [
       'Interior and exterior glass',
       'Screens, tracks, and sills',
@@ -29,7 +29,7 @@ export const services: ServiceSummary[] = [
     name: 'Commercial Window Cleaning',
     shortName: 'Commercial',
     blurb:
-      'Clean, welcoming storefronts and offices that make a great first impression, on a schedule that fits your business.',
+      'Spotless storefronts and offices that make a great first impression — on a schedule that fits how you actually work.',
     bullets: [
       'Storefronts and offices',
       'Small business and multi-unit properties',

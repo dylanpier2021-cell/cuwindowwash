@@ -49,10 +49,14 @@ const config: Config = {
       },
       borderRadius: {
         '4xl': '2rem',
+        '5xl': '2.5rem',
       },
       boxShadow: {
         soft: '0 10px 40px -12px rgba(6, 122, 169, 0.25)',
         card: '0 8px 30px -10px rgba(11, 75, 115, 0.18)',
+        // Bigger, friendlier "lift" + a bright sky glow for big CTAs.
+        'soft-lg': '0 24px 60px -18px rgba(6, 122, 169, 0.30)',
+        glow: '0 16px 50px -12px rgba(6, 168, 244, 0.45)',
       },
       backgroundImage: {
         'sky-fade': 'linear-gradient(180deg, #eff9ff 0%, #ffffff 100%)',
@@ -66,10 +70,16 @@ const config: Config = {
           '0%, 100%': { transform: 'translateY(0)' },
           '50%': { transform: 'translateY(-8px)' },
         },
+        // Gentle bobbing for the floating "badge" chips on the hero.
+        'floaty-slow': {
+          '0%, 100%': { transform: 'translateY(0) rotate(-1deg)' },
+          '50%': { transform: 'translateY(-6px) rotate(1deg)' },
+        },
       },
       animation: {
         sparkle: 'sparkle 2.8s ease-in-out infinite',
         floaty: 'floaty 6s ease-in-out infinite',
+        'floaty-slow': 'floaty-slow 7s ease-in-out infinite',
       },
     },
   },

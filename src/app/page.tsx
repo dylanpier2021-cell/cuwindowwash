@@ -22,7 +22,7 @@ export const metadata: Metadata = buildMetadata({
   path: '/',
 });
 
-const heroPoints = ['Homes and businesses', 'Inside and out', 'Locally owned and operated'];
+const heroPoints = ['Homes & businesses', 'Inside & out', 'Owned by an actual neighbor'];
 
 export default function HomePage() {
   return (
@@ -32,21 +32,23 @@ export default function HomePage() {
         <div aria-hidden="true" className="pointer-events-none absolute inset-0">
           <SparkleIcon className="absolute left-[6%] top-16 h-7 w-7 animate-sparkle text-sky-300" />
           <SparkleIcon className="absolute right-[40%] top-10 h-5 w-5 animate-sparkle text-grass-300" />
+          <SparkleIcon className="absolute left-[45%] bottom-12 h-4 w-4 animate-sparkle text-sky-200" />
         </div>
-        <div className="container-page relative grid items-center gap-10 py-14 sm:py-20 lg:grid-cols-2">
+        <div className="container-page relative grid items-center gap-10 py-16 sm:py-24 lg:grid-cols-2">
           <div>
             <span className="eyebrow mb-5">
               <SparkleIcon className="h-4 w-4" />
               Champaign-Urbana window cleaning
             </span>
-            <h1 className="text-4xl font-extrabold leading-tight tracking-tight text-slate-900 sm:text-5xl">
-              Crystal-clear windows for Champaign-Urbana homes and businesses
+            <h1 className="text-4xl font-extrabold leading-[1.05] tracking-tight text-slate-900 sm:text-6xl">
+              Let&apos;s make your windows{' '}
+              <span className="text-sky-500">actually clear</span> again
             </h1>
             <p className="mt-5 max-w-xl text-lg text-slate-600">
-              Hi, I am Noah. I clean windows the careful way, inside and out, so your home or business shines. Friendly,
-              dependable, and proudly local.
+              Hey, I&apos;m Noah. I clean windows the careful way &mdash; glass, screens, tracks, the works &mdash; so
+              your home or business looks bright and happy again. Friendly, dependable, and proudly local.
             </p>
-            <ul className="mt-6 flex flex-wrap gap-x-5 gap-y-2 text-sm font-semibold text-slate-700">
+            <ul className="mt-6 flex flex-wrap gap-x-5 gap-y-2 text-sm font-bold text-slate-700">
               {heroPoints.map((point) => (
                 <li key={point} className="inline-flex items-center gap-2">
                   <CheckIcon className="h-4 w-4 text-grass-500" />
@@ -55,30 +57,31 @@ export default function HomePage() {
               ))}
             </ul>
             <div className="mt-8 flex flex-wrap items-center gap-3">
-              <Link href="/contact" className="btn-primary">
-                Get a Free Quote
+              <Link href="/contact" className="btn-primary btn-lg">
+                Get my free quote
               </Link>
-              <a href={`tel:${siteConfig.phoneHref}`} className="btn-ghost">
+              <a href={`tel:${siteConfig.phoneHref}`} className="btn-ghost btn-lg">
                 <PhoneIcon className="h-5 w-5" />
                 {siteConfig.phone}
               </a>
             </div>
-            <p className="mt-4 text-sm text-slate-500">{siteConfig.serviceAreaShort}</p>
+            <p className="mt-4 text-sm font-medium text-slate-500">{siteConfig.serviceAreaShort}</p>
           </div>
 
-          <div className="relative">
-            <div className="overflow-hidden rounded-4xl bg-white p-3 shadow-soft">
-              {/* Licensed stock photo (Pexels). SWAP POINT: replace with a real photo of Noah's work. */}
+          <div className="relative animate-floaty">
+            <div className="overflow-hidden rounded-5xl bg-white p-3 shadow-soft-lg">
+              {/* Licensed stock photo (Pexels), windows only. SWAP POINT: replace with a real photo of Noah's work. */}
               <Image
                 src="/images/hero-window-cleaning.jpg"
-                alt="A professional cleaning a window to a clear, streak-free shine"
+                alt="A grid of crystal-clear windows reflecting a bright blue sky and white clouds"
                 width={1600}
                 height={1080}
                 priority
-                className="h-auto w-full rounded-3xl object-cover"
+                className="h-auto w-full rounded-4xl object-cover"
               />
             </div>
-            <div className="absolute -bottom-4 left-6 hidden rounded-2xl bg-grass-500 px-4 py-3 text-sm font-bold text-white shadow-soft sm:block">
+            <div className="absolute -bottom-4 left-6 hidden rounded-2xl bg-grass-500 px-4 py-3 text-sm font-extrabold text-white shadow-soft animate-floaty-slow sm:flex sm:items-center sm:gap-2">
+              <SparkleIcon className="h-4 w-4" />
               Bright, streak-free glass
             </div>
           </div>
@@ -89,12 +92,12 @@ export default function HomePage() {
       <section className="py-16">
         <div className="container-page">
           <div className="mx-auto max-w-2xl text-center">
-            <span className="eyebrow mb-4">What we clean</span>
+            <span className="eyebrow mb-4">What I clean</span>
             <h2 className="text-3xl font-extrabold tracking-tight text-slate-900 sm:text-4xl">
-              Window cleaning for homes and businesses
+              Homes and businesses, same sparkle
             </h2>
             <p className="mt-3 text-lg text-slate-600">
-              Two focused services, done with the same care and attention to detail.
+              Two focused services. Same careful, slightly obsessive clean either way.
             </p>
           </div>
           <div className="mt-10 grid gap-6 md:grid-cols-2">
@@ -104,7 +107,7 @@ export default function HomePage() {
           </div>
           <div className="mt-8 text-center">
             <Link href="/services" className="btn-ghost">
-              See all services
+              See everything I do
             </Link>
           </div>
         </div>
@@ -119,10 +122,10 @@ export default function HomePage() {
           <div className="mx-auto max-w-2xl text-center">
             <span className="eyebrow mb-4">Proudly local</span>
             <h2 className="text-3xl font-extrabold tracking-tight text-slate-900 sm:text-4xl">
-              Serving Champaign County
+              I clean windows all over the county
             </h2>
             <p className="mt-3 text-lg text-slate-600">
-              Noah cleans windows across these central-Illinois communities and the areas in between.
+              From Champaign to Mahomet and the towns in between &mdash; if you&apos;re nearby, I&apos;ve probably got you.
             </p>
           </div>
           <div className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">

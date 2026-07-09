@@ -37,7 +37,7 @@ export default function LocationsPage() {
             ))}
           </div>
           <p className="mt-8 text-center text-slate-600">
-            Do not see your town listed? You may still be in range. Reach out and ask.
+            Don&apos;t see your town? You might still be in range &mdash; just ask, I&apos;m happy to check.
           </p>
         </div>
       </section>

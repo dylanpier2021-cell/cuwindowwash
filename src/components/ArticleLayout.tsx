@@ -48,15 +48,15 @@ export default function ArticleLayout({ meta, children }: { meta: PostMeta; chil
             </h1>
           </header>
 
-          <div className="mt-8 overflow-hidden rounded-4xl bg-white p-2 shadow-soft">
-            {/* SWAP POINT: replace blog images in /public/images with real photos. */}
+          <div className="mt-8 overflow-hidden rounded-5xl bg-white p-2 shadow-soft-lg">
+            {/* SWAP POINT: replace blog images in /public/images with window-only photos. */}
             <Image
               src={meta.image}
               alt={meta.imageAlt}
               width={960}
               height={540}
               priority
-              className="h-auto w-full rounded-3xl object-cover"
+              className="h-auto w-full rounded-4xl object-cover"
             />
           </div>
 
