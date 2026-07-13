@@ -2,7 +2,7 @@ import { siteConfig } from '@/siteConfig';
 import { SparkleIcon } from './icons';
 
 /**
- * Wordmark logo. Text comes from siteConfig.businessName so a future DBA swap
+ * Wordmark logo. The brand name comes from siteConfig.businessName so a rename
  * updates the logo too. The mark is a simple clean-glass square with a sparkle.
  */
 export default function Logo({ className = '' }: { className?: string }) {
@@ -15,7 +15,7 @@ export default function Logo({ className = '' }: { className?: string }) {
       <span className="flex flex-col leading-none">
         <span className="text-lg font-extrabold tracking-tight text-slate-900">{siteConfig.businessName}</span>
         <span className="text-[11px] font-semibold uppercase tracking-[0.18em] text-sky-600">
-          Window Cleaning
+          Champaign&ndash;Urbana
         </span>
       </span>
     </span>

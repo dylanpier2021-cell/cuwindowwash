@@ -24,7 +24,7 @@ export default function Header() {
   return (
     <header className="sticky top-0 z-50 border-b border-sky-100 bg-white/90 backdrop-blur">
       <div className="container-page flex h-16 items-center justify-between gap-4">
-        <Link href="/" aria-label={`${siteConfig.businessName} Window Cleaning home`} className="shrink-0">
+        <Link href="/" aria-label={`${siteConfig.businessName} home`} className="shrink-0">
           <Logo />
         </Link>
 

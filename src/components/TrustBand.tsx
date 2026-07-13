@@ -1,10 +1,11 @@
 import { SparkleIcon, MapPinIcon, CheckIcon, StarIcon } from './icons';
 
 /**
- * Why-choose-Noah trust band. NOTE: We deliberately do NOT claim "fully insured"
- * yet. An unverified claim can read as deceptive and risk the A2P review.
- * TODO (Noah to confirm): once insurance is verified, add an "Fully insured"
- * item here and the matching line on the About and Services pages.
+ * Why-choose-CU-Window-Wash trust band. NOTE: We deliberately do NOT claim
+ * "licensed" or "fully insured" yet, because those are factual claims that must
+ * be true before we print them.
+ * [[NOAH: confirm licensed/insured status]] — once verified, add a "Licensed &
+ * insured" item here and the matching line on the About and Services pages.
  */
 const trustItems = [
   {
@@ -15,12 +16,12 @@ const trustItems = [
   {
     icon: CheckIcon,
     title: 'Reliable and on time',
-    body: 'Clear communication, on-time arrival, and tidy work. We show up when we say we will.',
+    body: 'Clear communication, on-time arrival, and tidy work. We show up when we say we will, and we respect your home.',
   },
   {
     icon: StarIcon,
-    title: 'Satisfaction focused',
-    body: 'Detail-oriented work and an honest standard. If something is not right, we make it right.',
+    title: 'Satisfaction guaranteed',
+    body: 'If a pane is not right when we are done, tell us and we come back to fix it. No fuss, no charge. That is the promise.',
   },
   {
     icon: SparkleIcon,

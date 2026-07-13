@@ -5,7 +5,7 @@ export const faqs: Faq[] = [
   {
     question: 'What areas do you serve?',
     answer:
-      'Noah Green serves Champaign, Urbana, Savoy, Mahomet, St. Joseph, Monticello, and the surrounding Champaign County area. All work is by appointment.',
+      'CU Window Wash serves Champaign, Urbana, Savoy, Mahomet, St. Joseph, Monticello, and the surrounding Champaign County area. All work is by appointment.',
   },
   {
     question: 'Do you clean both the inside and outside of windows?',

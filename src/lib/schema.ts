@@ -12,7 +12,7 @@ export function localBusinessSchema() {
     '@context': 'https://schema.org',
     '@type': 'LocalBusiness',
     '@id': `${siteConfig.url}/#business`,
-    name: `${siteConfig.businessName} Window Cleaning`,
+    name: siteConfig.businessName,
     description: siteConfig.shortDescription,
     url: siteConfig.url,
     telephone: siteConfig.phone,
@@ -57,7 +57,7 @@ export function serviceSchema(args: { name: string; description: string; path: s
     url: `${siteConfig.url}${args.path}`,
     provider: {
       '@type': 'LocalBusiness',
-      name: `${siteConfig.businessName} Window Cleaning`,
+      name: siteConfig.businessName,
       telephone: siteConfig.phone,
       email: siteConfig.email,
       url: siteConfig.url,
@@ -85,7 +85,7 @@ export function articleSchema(args: {
     author: { '@type': 'Person', name: siteConfig.ownerName },
     publisher: {
       '@type': 'Organization',
-      name: `${siteConfig.businessName} Window Cleaning`,
+      name: siteConfig.businessName,
       url: siteConfig.url,
     },
   };

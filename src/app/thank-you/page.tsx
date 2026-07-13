@@ -9,7 +9,7 @@ import { CheckIcon, PhoneIcon, SparkleIcon } from '@/components/icons';
 export const metadata: Metadata = buildMetadata({
   title: 'Thank You',
   description:
-    'Thank you for reaching out to Noah Green Window Cleaning. Your request has been received and Noah will get back to you quickly with your free quote.',
+    'Thank you for reaching out to CU Window Wash. Your request has been received and Noah will get back to you quickly with your free quote.',
   path: '/thank-you',
 });
 

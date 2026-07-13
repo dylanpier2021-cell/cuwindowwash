@@ -15,8 +15,8 @@ import StarRating from '@/components/StarRating';
  * review-gating pages.
  */
 export const metadata: Metadata = {
-  title: `Leave a Review | ${siteConfig.businessName} Window Cleaning`,
-  description: `Tell us how ${siteConfig.businessName} Window Cleaning did. It takes just a few seconds.`,
+  title: `Leave a Review | ${siteConfig.businessName}`,
+  description: `Tell us how ${siteConfig.businessName} did. It takes just a few seconds.`,
   alternates: { canonical: `${siteConfig.url}/review` },
   robots: { index: false, follow: false },
 };
@@ -31,7 +31,7 @@ export default function ReviewPage() {
       </div>
 
       <div className="container-page relative flex min-h-[70vh] flex-col items-center justify-center py-20 text-center">
-        <span className="eyebrow mb-4">{siteConfig.businessName} Window Cleaning</span>
+        <span className="eyebrow mb-4">{siteConfig.businessName}</span>
         <h1 className="max-w-2xl text-3xl font-extrabold tracking-tight text-slate-900 sm:text-4xl md:text-5xl">
           How did we do?
         </h1>

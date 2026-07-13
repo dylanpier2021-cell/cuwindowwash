@@ -12,7 +12,7 @@ import { PhoneIcon, MailIcon, MapPinIcon, CheckIcon } from '@/components/icons';
 export const metadata: Metadata = buildMetadata({
   title: 'Contact and Free Quote',
   description:
-    'Request a free window cleaning quote from Noah Green for your Champaign-Urbana home or business. Call, text, or fill out the quick form to get started.',
+    'Request a free window cleaning quote from Noah at CU Window Wash for your Champaign-Urbana home or business. Call, text, or fill out the quick form to get started.',
   path: '/contact',
 });
 

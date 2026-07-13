@@ -16,9 +16,9 @@ import QuoteCTA from '@/components/QuoteCTA';
 import { SparkleIcon, PhoneIcon, CheckIcon } from '@/components/icons';
 
 export const metadata: Metadata = buildMetadata({
-  title: `${siteConfig.businessName} Window Cleaning | ${siteConfig.tagline}`,
+  title: `${siteConfig.businessName} | ${siteConfig.tagline}`,
   description:
-    'Friendly, dependable window cleaning for homes and businesses in Champaign, Urbana, and the surrounding area. Get a free quote from Noah Green today.',
+    'Friendly, dependable window cleaning for homes and businesses in Champaign, Urbana, and the surrounding area. Get a free quote from Noah at CU Window Wash today.',
   path: '/',
 });
 
@@ -41,12 +41,13 @@ export default function HomePage() {
               Champaign-Urbana window cleaning
             </span>
             <h1 className="text-4xl font-extrabold leading-[1.05] tracking-tight text-slate-900 sm:text-6xl">
-              Let&apos;s make your windows{' '}
-              <span className="text-sky-500">actually clear</span> again
+              Windows so clear you&apos;ll{' '}
+              <span className="text-sky-500">check twice</span> for glass
             </h1>
             <p className="mt-5 max-w-xl text-lg text-slate-600">
-              Hey, I&apos;m Noah. I clean windows the careful way &mdash; glass, screens, tracks, the works &mdash; so
-              your home or business looks bright and happy again. Friendly, dependable, and proudly local.
+              Hey, I&apos;m Noah &mdash; and CU Window Wash is my little local shop. I clean windows the careful way
+              &mdash; glass, screens, tracks, the works &mdash; so more sunshine gets in and your place looks bright and
+              happy again. Friendly, dependable, and proudly Champaign-Urbana.
             </p>
             <ul className="mt-6 flex flex-wrap gap-x-5 gap-y-2 text-sm font-bold text-slate-700">
               {heroPoints.map((point) => (
@@ -66,6 +67,10 @@ export default function HomePage() {
               </a>
             </div>
             <p className="mt-4 text-sm font-medium text-slate-500">{siteConfig.serviceAreaShort}</p>
+            <p className="mt-5 inline-flex items-center gap-2 rounded-full bg-white/70 px-3.5 py-1.5 text-xs font-semibold text-sky-700 ring-1 ring-sky-100">
+              <SparkleIcon className="h-3.5 w-3.5" />
+              Fun fact: clean windows can let in up to a third more daylight. Cheaper than a new lamp.
+            </p>
           </div>
 
           <div className="relative animate-floaty">

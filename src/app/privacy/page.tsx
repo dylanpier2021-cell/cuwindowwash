@@ -8,7 +8,7 @@ import Breadcrumbs from '@/components/Breadcrumbs';
 export const metadata: Metadata = buildMetadata({
   title: 'Privacy Policy',
   description:
-    'Privacy Policy for Noah Green, a sole proprietorship providing window cleaning in the Champaign-Urbana area, including how SMS opt-in information is handled.',
+    'Privacy Policy for CU Window Wash, a sole proprietorship owned by Noah Green providing window cleaning in the Champaign-Urbana area, including how SMS opt-in information is handled.',
   path: '/privacy',
 });
 

@@ -14,8 +14,8 @@ import FeedbackForm from '@/components/FeedbackForm';
  * Noindex, like /review. It is a direct-link page only.
  */
 export const metadata: Metadata = {
-  title: `Share Your Feedback | ${siteConfig.businessName} Window Cleaning`,
-  description: `Tell ${siteConfig.businessName} Window Cleaning what went wrong so we can make it right.`,
+  title: `Share Your Feedback | ${siteConfig.businessName}`,
+  description: `Tell ${siteConfig.businessName} what went wrong so we can make it right.`,
   alternates: { canonical: `${siteConfig.url}/feedback` },
   robots: { index: false, follow: false },
 };

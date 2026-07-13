@@ -52,7 +52,7 @@ export const posts: PostMeta[] = [
     path: '/blog/what-to-expect-from-a-professional-visit',
     title: 'What to Expect From a Professional Window Cleaning Visit',
     description:
-      'From the first quote to the final wipe-down, here is exactly what happens during a professional window cleaning visit with Noah Green in Champaign-Urbana.',
+      'From the first quote to the final wipe-down, here is exactly what happens during a professional window cleaning visit with CU Window Wash in Champaign-Urbana.',
     excerpt:
       'Never hired a window cleaner before? Here is a friendly walk-through of the whole visit, so you know exactly what to expect from start to finish.',
     date: '2026-06-09',

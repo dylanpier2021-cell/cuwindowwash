@@ -9,9 +9,9 @@ import QuoteCTA from '@/components/QuoteCTA';
 import { CheckIcon, PhoneIcon, MailIcon, MapPinIcon } from '@/components/icons';
 
 export const metadata: Metadata = buildMetadata({
-  title: 'About Noah Green',
+  title: 'Meet Noah, Owner of CU Window Wash',
   description:
-    'Meet Noah Green, the owner and operator behind Champaign-Urbana window cleaning. Honest, dependable, detail-oriented work for local homes and businesses.',
+    'Meet Noah Green, the owner and operator behind CU Window Wash. Honest, dependable, detail-oriented window cleaning for Champaign-Urbana homes and businesses.',
   path: '/about',
 });
 
@@ -41,8 +41,8 @@ export default function AboutPage() {
       />
       <PageHero
         eyebrow="Meet your window cleaner"
-        title="Hi, I am Noah Green"
-        subtitle="The owner, operator, and the person who will actually be cleaning your windows."
+        title="Hey, I'm Noah"
+        subtitle="Owner of CU Window Wash, and the person who will actually be cleaning your windows."
       />
 
       <section className="py-16">
@@ -92,7 +92,7 @@ export default function AboutPage() {
           <div className="prose-page">
             <h2>My story</h2>
             <p>
-              I started cleaning windows because I like the kind of work you can see the moment you are done. There is
+              I started CU Window Wash because I like the kind of work you can see the moment you are done. There is
               something satisfying about pulling a squeegee across a dirty pane and watching the whole room get brighter.
               What began as a careful side job turned into something I am proud to do full time for my neighbors here in
               Champaign-Urbana.

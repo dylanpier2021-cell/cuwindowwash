@@ -8,7 +8,7 @@ import Breadcrumbs from '@/components/Breadcrumbs';
 export const metadata: Metadata = buildMetadata({
   title: 'Terms & Conditions',
   description:
-    'Terms and Conditions for window cleaning services from Noah Green, a sole proprietorship serving the Champaign-Urbana area, including SMS messaging terms.',
+    'Terms and Conditions for window cleaning services from CU Window Wash, a sole proprietorship owned by Noah Green serving the Champaign-Urbana area, including SMS messaging terms.',
   path: '/terms',
 });
 

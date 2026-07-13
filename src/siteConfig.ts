@@ -9,26 +9,26 @@
  * details are inconsistent across the website, so nothing should be hardcoded
  * elsewhere.
  *
- * BRAND NAME SWAP:
- * The business currently operates as a sole proprietorship under the owner's
- * legal name, "Noah Green", with no DBA. If Noah ever registers a DBA, change
- * `businessName` below (and, if the legal entity changes, `legalEntity`) and the
- * whole site updates. Do NOT scatter the name anywhere else.
+ * BRAND NAME:
+ * The public brand is "CU Window Wash". The business is a sole proprietorship
+ * owned and operated by Noah Green (his legal name). `businessName` is the
+ * customer-facing brand; `ownerName` is the real person behind it, used in the
+ * owner's-note voice and as the human contact in legal/SMS sections. Change a
+ * value here and the whole site updates. Do NOT scatter the name anywhere else.
  * ----------------------------------------------------------------------------
  */
 
 export const siteConfig = {
   // --- Brand / identity -----------------------------------------------------
-  /** Public-facing business name shown everywhere. Swap here if a DBA is registered. */
-  businessName: 'Noah Green',
-  /** Owner's legal name (used in legal docs and SMS consent as the message sender). */
+  /** Public-facing business name shown everywhere (logo, titles, footer, schema). */
+  businessName: 'CU Window Wash',
+  /** Owner's real name — the neighbor behind the brand. Used in the owner's note and legal/SMS sections. */
   ownerName: 'Noah Green',
   /**
    * Exact legal description for Privacy Policy and Terms. The business is a sole
-   * proprietorship, NOT an LLC or corporation. Do not reference an entity, DBA,
-   * corporation, or partners anywhere.
+   * proprietorship, NOT an LLC or corporation. Do not reference a corporation or partners.
    */
-  legalEntity: 'Noah Green, a sole proprietorship owned by Noah Green',
+  legalEntity: 'CU Window Wash, a sole proprietorship owned and operated by Noah Green',
   tagline: 'Crystal-clear windows for Champaign-Urbana homes and businesses',
   shortDescription:
     'Friendly, dependable, locally owned window cleaning for homes and businesses across Champaign, Urbana, and the surrounding area.',

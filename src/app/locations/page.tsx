@@ -10,7 +10,7 @@ import QuoteCTA from '@/components/QuoteCTA';
 export const metadata: Metadata = buildMetadata({
   title: 'Service Area',
   description:
-    'Noah Green provides window cleaning across Champaign, Urbana, Savoy, Mahomet, St. Joseph, and Monticello. Find your community and get a free quote.',
+    'CU Window Wash provides window cleaning across Champaign, Urbana, Savoy, Mahomet, St. Joseph, and Monticello. Find your community and get a free quote.',
   path: '/locations',
 });
 

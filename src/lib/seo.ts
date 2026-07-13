@@ -18,7 +18,7 @@ type BuildMetadataArgs = {
 export function buildMetadata({ title, description, path, image }: BuildMetadataArgs): Metadata {
   const canonical = path === '/' ? siteConfig.url : `${siteConfig.url}${path}`;
   const ogImage = image ?? siteConfig.ogImage;
-  const fullTitle = path === '/' ? title : `${title} | ${siteConfig.businessName} Window Cleaning`;
+  const fullTitle = path === '/' ? title : `${title} | ${siteConfig.businessName}`;
 
   return {
     title: fullTitle,
@@ -32,11 +32,11 @@ export function buildMetadata({ title, description, path, image }: BuildMetadata
     openGraph: {
       type: 'website',
       url: canonical,
-      siteName: `${siteConfig.businessName} Window Cleaning`,
+      siteName: siteConfig.businessName,
       title: fullTitle,
       description,
       locale: 'en_US',
-      images: [{ url: ogImage, width: 1200, height: 630, alt: `${siteConfig.businessName} Window Cleaning` }],
+      images: [{ url: ogImage, width: 1200, height: 630, alt: `${siteConfig.businessName} — Champaign-Urbana window cleaning` }],
     },
     twitter: {
       card: 'summary_large_image',

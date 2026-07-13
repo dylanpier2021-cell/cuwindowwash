@@ -24,7 +24,7 @@ export const locationsContent: Record<string, LocationContent> = {
     name: 'Champaign',
     metaTitle: 'Window Cleaning in Champaign, IL',
     metaDescription:
-      'Professional window cleaning in Champaign, IL for homes and businesses, from Midtown bungalows to Campustown storefronts. Free quotes from Noah Green.',
+      'Professional window cleaning in Champaign, IL for homes and businesses, from Midtown bungalows to Campustown storefronts. Free quotes from CU Window Wash.',
     heroSubtitle: 'From Midtown bungalows to West Champaign new builds and busy Campustown storefronts.',
     intro: [
       'Champaign is a city of contrasts, and its windows show it. You have the character homes around Midtown and Old Town with their older wood frames, the newer subdivisions spreading out toward the west side, and the constant energy of Campustown and downtown. Each of those calls for a slightly different touch, and I enjoy all of it.',
@@ -50,7 +50,7 @@ export const locationsContent: Record<string, LocationContent> = {
     name: 'Urbana',
     metaTitle: 'Window Cleaning in Urbana, IL',
     metaDescription:
-      'Window cleaning in Urbana, IL for historic homes and downtown businesses near Crystal Lake Park and campus. Friendly, detail-oriented service from Noah Green.',
+      'Window cleaning in Urbana, IL for historic homes and downtown businesses near Crystal Lake Park and campus. Friendly, detail-oriented service from CU Window Wash.',
     heroSubtitle: 'Historic homes near Crystal Lake Park and downtown shops that deserve to shine.',
     intro: [
       'Urbana has a lot of soul. The tree-lined streets near campus, the historic homes around the west side, and the easygoing feel of downtown all give the city its own personality. Many Urbana homes have beautiful older windows that reward a careful, patient cleaning, and that is exactly the kind of work I like to do.',
@@ -76,7 +76,7 @@ export const locationsContent: Record<string, LocationContent> = {
     name: 'Savoy',
     metaTitle: 'Window Cleaning in Savoy, IL',
     metaDescription:
-      'Window cleaning in Savoy, IL for newer subdivisions and growing business plazas just south of Champaign. Get a free quote from Noah Green.',
+      'Window cleaning in Savoy, IL for newer subdivisions and growing business plazas just south of Champaign. Get a free quote from CU Window Wash.',
     heroSubtitle: 'Newer subdivisions and growing business plazas just south of campus.',
     intro: [
       'Savoy has grown into one of the most popular spots for families in the area, and it is easy to see why. The newer subdivisions are bright and well kept, with the kind of large modern windows that look fantastic when they are clean and a little sad when they are not. Keeping that fresh, newer-home look is something I genuinely enjoy helping with.',
@@ -102,7 +102,7 @@ export const locationsContent: Record<string, LocationContent> = {
     name: 'Mahomet',
     metaTitle: 'Window Cleaning in Mahomet, IL',
     metaDescription:
-      'Window cleaning in Mahomet, IL for lake-view homes and Main Street businesses near the Sangamon River. Friendly local service from Noah Green.',
+      'Window cleaning in Mahomet, IL for lake-view homes and Main Street businesses near the Sangamon River. Friendly local service from CU Window Wash.',
     heroSubtitle: 'Lake-view homes and Main Street businesses out by the Sangamon River.',
     intro: [
       'Mahomet has a relaxed, get-outside kind of feel, with the Sangamon River winding through and Lake of the Woods drawing folks out on nice days. A lot of homes here are built to take in the view, which is wonderful right up until the glass gets cloudy. Bringing back those clear sightlines to the water and the trees is some of my favorite work.',
@@ -128,7 +128,7 @@ export const locationsContent: Record<string, LocationContent> = {
     name: 'St. Joseph',
     metaTitle: 'Window Cleaning in St. Joseph, IL',
     metaDescription:
-      'Window cleaning in St. Joseph, IL for friendly small-town homes and storefronts just east of Urbana. Get a free quote from Noah Green.',
+      'Window cleaning in St. Joseph, IL for friendly small-town homes and storefronts just east of Urbana. Get a free quote from CU Window Wash.',
     heroSubtitle: 'Friendly small-town homes and storefronts just east of Urbana.',
     intro: [
       'St. Joseph has that genuine small-town warmth, the kind of place where people know their neighbors and take pride in their homes. The pace is a little easier out here, and the community feel is strong. I love working in towns like St. Joe, where a clean set of windows and a job done right still mean a lot.',
@@ -154,7 +154,7 @@ export const locationsContent: Record<string, LocationContent> = {
     name: 'Monticello',
     metaTitle: 'Window Cleaning in Monticello, IL',
     metaDescription:
-      'Window cleaning in Monticello, IL for classic homes near Allerton Park and businesses around the historic square. Friendly service from Noah Green.',
+      'Window cleaning in Monticello, IL for classic homes near Allerton Park and businesses around the historic square. Friendly service from CU Window Wash.',
     heroSubtitle: 'Classic homes near the Allerton Park area and a charming historic square.',
     intro: [
       'Monticello is a short drive west, and it is well worth the trip. The town has a postcard-worthy historic square, classic homes with real character, and the natural beauty of the Allerton Park area nearby. Older and historic homes often have lovely, detailed windows that reward a careful hand, and that is exactly how I like to work.',

@@ -9,11 +9,11 @@ import { localBusinessSchema } from '@/lib/schema';
 export const metadata: Metadata = {
   metadataBase: new URL(siteConfig.url),
   title: {
-    default: `${siteConfig.businessName} Window Cleaning | ${siteConfig.tagline}`,
+    default: `${siteConfig.businessName} | ${siteConfig.tagline}`,
     template: `%s`,
   },
   description: siteConfig.shortDescription,
-  applicationName: `${siteConfig.businessName} Window Cleaning`,
+  applicationName: siteConfig.businessName,
   authors: [{ name: siteConfig.ownerName }],
   creator: siteConfig.ownerName,
   publisher: siteConfig.businessName,
