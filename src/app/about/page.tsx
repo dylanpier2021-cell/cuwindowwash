@@ -49,15 +49,13 @@ export default function AboutPage() {
         <div className="container-page grid gap-12 lg:grid-cols-[1fr_1.4fr]">
           <div>
             <div className="overflow-hidden rounded-5xl bg-white p-3 shadow-soft-lg">
-              {/* Licensed stock photo (Pexels) of a clean window, windows only. We do NOT
-                  use a stock person here, since presenting a stranger as Noah would
-                  be misleading. SWAP POINT: replace with a real professional photo of Noah Green. */}
+              {/* Real photo of Noah Green, owner of CU Window Wash, provided by the owner. */}
               <Image
-                src="/images/about-windows.jpg"
-                alt="A spotless, freshly cleaned window pane with a bright, clear view beyond"
-                width={1000}
-                height={1000}
-                className="h-auto w-full rounded-4xl object-cover"
+                src="/images/noah-owner.jpg"
+                alt="Noah Green, owner of CU Window Wash, smiling with a thumbs up and holding his window-cleaning brush in a driveway"
+                width={360}
+                height={640}
+                className="mx-auto h-auto w-full max-w-xs rounded-4xl object-cover"
               />
             </div>
             <div className="mt-6 rounded-3xl border border-sky-100 bg-sky-50/60 p-6">

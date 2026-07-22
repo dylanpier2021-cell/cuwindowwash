@@ -74,20 +74,20 @@ export default function HomePage() {
           </div>
 
           <div className="relative animate-floaty">
-            <div className="overflow-hidden rounded-5xl bg-white p-3 shadow-soft-lg">
-              {/* Licensed stock photo (Pexels), windows only. SWAP POINT: replace with a real photo of Noah's work. */}
+            <div className="mx-auto max-w-sm overflow-hidden rounded-5xl bg-white p-3 shadow-soft-lg">
+              {/* Real photo of Noah Green, the owner, provided by the owner. */}
               <Image
-                src="/images/hero-window-cleaning.jpg"
-                alt="A grid of crystal-clear windows reflecting a bright blue sky and white clouds"
-                width={1600}
-                height={1080}
+                src="/images/noah-owner.jpg"
+                alt="Noah Green, owner of CU Window Wash, giving a thumbs up and holding his window-cleaning brush outside a Champaign-Urbana home"
+                width={360}
+                height={640}
                 priority
                 className="h-auto w-full rounded-4xl object-cover"
               />
             </div>
             <div className="absolute -bottom-4 left-6 hidden rounded-2xl bg-grass-500 px-4 py-3 text-sm font-extrabold text-white shadow-soft animate-floaty-slow sm:flex sm:items-center sm:gap-2">
               <SparkleIcon className="h-4 w-4" />
-              Bright, streak-free glass
+              Hi, I&apos;m Noah
             </div>
           </div>
         </div>

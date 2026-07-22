@@ -1,28 +1,45 @@
+import Link from 'next/link';
+import { siteConfig } from '@/siteConfig';
 import { StarIcon } from './icons';
 
 /**
- * PLACEHOLDER TESTIMONIALS.
+ * REAL CUSTOMER TESTIMONIALS.
  * ----------------------------------------------------------------------------
- * These are sample reviews written as examples ONLY. Swap each one for a real,
- * verifiable customer review before relying on them. Do not present placeholder
- * text as a genuine review in production.
- * TODO (Noah): replace name, city, and quote with real customer reviews.
+ * These are genuine reviews left for Noah on the CU Window Wash Google Business
+ * Profile, quoted verbatim. Names are shown exactly as the reviewers posted them
+ * publicly on Google. Add new ones here as they come in, and keep the quote text
+ * unchanged so nothing is misrepresented.
+ * ----------------------------------------------------------------------------
  */
-const placeholderTestimonials = [
+type Testimonial = {
+  quote: string;
+  /** Reviewer name exactly as shown on the public Google review. */
+  name: string;
+  rating: number;
+};
+
+const testimonials: Testimonial[] = [
   {
-    quote: 'Our windows have not looked this clear in years. Friendly, on time, and the glass is spotless.',
-    name: 'Sample Customer',
-    city: 'Champaign, IL',
+    quote:
+      'They did a fantastic job on my windows. Communication was great, they showed up on time, and finished very quickly. Will definitely use them again.',
+    name: 'Jen Savener',
+    rating: 5,
   },
   {
-    quote: 'Noah did a great job on our storefront. The difference out front was night and day.',
-    name: 'Sample Customer',
-    city: 'Urbana, IL',
+    quote:
+      'Just had Noah do all my windows inside and out. What a great job. Very nice and hard working entrepreneur! Waiting for him to come do all our windows at our dealership!',
+    name: 'Lori Shields',
+    rating: 5,
   },
   {
-    quote: 'Easy to schedule, fair price, and he cleaned the tracks and screens too. Highly recommend.',
-    name: 'Sample Customer',
-    city: 'Savoy, IL',
+    quote: 'Noah did an awesome job! Our windows have never been cleaner!',
+    name: 'Ben Leitschuh',
+    rating: 5,
+  },
+  {
+    quote: 'Noah did a great job on our windows and was professional!',
+    name: 'I Riggs',
+    rating: 5,
   },
 ];
 
@@ -35,30 +52,33 @@ export default function Testimonials() {
           <h2 className="text-3xl font-extrabold tracking-tight text-slate-900 sm:text-4xl">
             What neighbors are saying
           </h2>
-          <p className="mt-3 text-sm font-semibold text-sky-700">
-            Sample reviews shown below. Real customer reviews coming soon.
+          <p className="mt-3 text-lg text-slate-600">
+            Real reviews from folks around Champaign-Urbana, straight from our Google page.
           </p>
         </div>
-        <div className="mt-10 grid gap-5 md:grid-cols-3">
-          {placeholderTestimonials.map((t, i) => (
+        <div className="mt-10 grid gap-5 sm:grid-cols-2">
+          {testimonials.map((t, i) => (
             <figure key={i} className="flex flex-col rounded-3xl border border-sky-100 bg-white p-6 shadow-card">
-              <div className="flex gap-1 text-grass-500" aria-label="Five stars">
-                {Array.from({ length: 5 }).map((_, s) => (
+              <div className="flex items-center gap-1 text-grass-500" aria-label={`${t.rating} out of 5 stars`}>
+                {Array.from({ length: t.rating }).map((_, s) => (
                   <StarIcon key={s} className="h-4 w-4" />
                 ))}
+                <span className="ml-auto text-[11px] font-semibold uppercase tracking-wide text-slate-400">
+                  Google review
+                </span>
               </div>
               <blockquote className="mt-4 flex-1 text-slate-700">
                 <p>&ldquo;{t.quote}&rdquo;</p>
               </blockquote>
-              <figcaption className="mt-4 text-sm font-semibold text-slate-900">
-                {t.name}
-                <span className="block text-xs font-normal text-slate-500">{t.city}</span>
-                <span className="mt-1 block text-[11px] font-semibold uppercase tracking-wide text-sky-500">
-                  Sample review
-                </span>
-              </figcaption>
+              <figcaption className="mt-4 text-sm font-semibold text-slate-900">{t.name}</figcaption>
             </figure>
           ))}
+        </div>
+        <div className="mt-10 text-center">
+          <Link href={siteConfig.googleReviewUrl} className="btn-ghost" target="_blank" rel="noopener noreferrer">
+            <StarIcon className="h-4 w-4 text-grass-500" />
+            Leave a review on Google
+          </Link>
         </div>
       </div>
     </section>
